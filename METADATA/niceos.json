@@ -1,0 +1,109 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:yasm:yasm:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "bison",
+      "gcc",
+      "gettext-devel",
+      "make",
+      "python3",
+      "xmlto"
+    ],
+    "Provides": [
+      "bundled(md5-plumb)",
+      "yasm-static = 1.3.0-1"
+    ],
+    "Requires": [
+      "yasm = 1.3.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/yasm@1.3.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "5ef16c220f7332fc4f1ea408f818c5cf045cee097498d009bd35c6003ccbfdee",
+  "metadata_format": 2,
+  "package_dir": "yasm",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/yasm.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "yasm-1.3.0.tar.gz",
+        "gost12": "3969cf1746f00596afbd157aac4fd47255ee6abb728a954c1ed204eee0ca5a88",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "yasm-1.3.0.tar.gz",
+        "remote_url": "https://www.tortall.net/projects/yasm/releases/yasm-1.3.0.tar.gz",
+        "sha256": "3dce6601b495f5b3d45b59f7d2492a340ee7e84b5beca17e48f862502bd5603f",
+        "size": 1492156,
+        "token": "https://www.tortall.net/projects/yasm/releases/yasm-1.3.0.tar.gz",
+        "wanted": "yasm-1.3.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.3.0-1",
+    "gost12": "c208b725fd6ea5a324d54f43e79a43eb765f047d6977330c5edf1d320606f49d",
+    "license": "BSD-2-Clause AND BSD-3-Clause AND (GPL-1.0-or-later AND GPL-2.0-or-later OR Artistic-1.0-Perl OR LGPL-2.0-or-later)",
+    "name_tag": "yasm",
+    "preprocessed_sha256": "cbaba69aed0c620647f00a45c3a8a64b4842a15080cc0595fbfb7d170710e511",
+    "release": "1",
+    "sha256": "a0d52c24410667ac7561e12e8d40b2e002120e2e3d73b5e5a8db72449833ceb5",
+    "summary": "Modular assembler for x86 and AMD64",
+    "url": "http://yasm.tortall.net/",
+    "version": "1.3.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.tortall.net",
+      "yasm.tortall.net"
+    ]
+  }
+}

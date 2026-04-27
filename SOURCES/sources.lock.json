@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "yasm-1.3.0.tar.gz",
+      "gost12": "3969cf1746f00596afbd157aac4fd47255ee6abb728a954c1ed204eee0ca5a88",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "yasm-1.3.0.tar.gz",
+      "remote_url": "https://www.tortall.net/projects/yasm/releases/yasm-1.3.0.tar.gz",
+      "sha256": "3dce6601b495f5b3d45b59f7d2492a340ee7e84b5beca17e48f862502bd5603f",
+      "size": 1492156,
+      "token": "https://www.tortall.net/projects/yasm/releases/yasm-1.3.0.tar.gz",
+      "wanted": "yasm-1.3.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "yasm",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.3.0-1",
+    "name": "yasm",
+    "release": "1",
+    "version": "1.3.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "yasm.spec",
+    "gost12": "c208b725fd6ea5a324d54f43e79a43eb765f047d6977330c5edf1d320606f49d",
+    "preprocessed_sha256": "cbaba69aed0c620647f00a45c3a8a64b4842a15080cc0595fbfb7d170710e511",
+    "sha256": "a0d52c24410667ac7561e12e8d40b2e002120e2e3d73b5e5a8db72449833ceb5"
+  }
+}
